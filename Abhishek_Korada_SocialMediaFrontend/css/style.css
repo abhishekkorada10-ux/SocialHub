@@ -1,0 +1,7 @@
+body{font-family:Arial;background:#f0f2f5;margin:0}
+nav{display:flex;justify-content:space-between;background:#1877F2;color:#fff;padding:10px 20px}
+.card,.center{max-width:500px;margin:30px auto;background:#fff;padding:20px;border-radius:12px;
+box-shadow:0 2px 8px rgba(0,0,0,.1)}
+input,textarea{width:100%;padding:10px;margin:8px 0}
+button,.btn{background:#1877F2;color:#fff;border:none;padding:10px 15px;border-radius:6px;cursor:pointer;text-decoration:none}
+.avatar{width:80px;height:80px;border-radius:50%;background:#ccc}

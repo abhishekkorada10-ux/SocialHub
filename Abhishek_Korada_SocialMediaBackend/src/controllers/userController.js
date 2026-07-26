@@ -1,0 +1,11 @@
+import User from '../models/User.js';
+
+export const getUsers = async (req,res)=>{
+  const users=await User.find();
+  res.json(users);
+};
+
+export const register = async (req,res)=>{
+  const user=await User.create(req.body);
+  res.status(201).json(user);
+};
